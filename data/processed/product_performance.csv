@@ -1,0 +1,127 @@
+Category,Item,Total_Revenue,Avg_Price,Units_Sold
+Espresso Based,Latte,657012.66,6.01,109402
+Drip Based,Cold Brew,428363.99,5.46,78387
+Baked Goods,Croissants,420447.14,4.93,85257
+Drip Based,Drip Coffee,393247.37,3.66,107306
+Baked Goods,Muffins,319415.71,5.13,62250
+Baked Goods,Scones,314027.71,4.72,66493
+Water and Sparkling Juice,Waters,268674.53,2.92,91929
+Espresso Based,Cappuccino,236854.21,5.5,43081
+Espresso Based,Chai Latte,161744.44,5.74,28180
+Espresso Based,Latte (L),155017.07,6.53,23737
+Espresso Based,Americano,133462.4,4.19,31888
+Espresso Based,Matcha,113337.47,6.32,17924
+Drip Based,Cold Brew (CB),104776.93,5.93,17680
+Espresso Based,Mocha,91853.88,6.22,14774
+Wholesale,3/4 lb Coffee,85021.61,16.44,5172
+Tea Drinks,Tea,78353.52,3.99,19620
+Drip Based,Drip Coffee (DRIP),63636.44,4.12,15446
+Milk and Juice,Juices,56546.26,4.63,12217
+Espresso Based,Cortado,55578.3,4.48,12408
+Espresso Based,Flat White,52830.08,5.61,9416
+Baked Goods,Good Batch,50370.13,4.32,11668
+Espresso Based,Espresso,45395.15,3.68,12350
+Tea Drinks,Iced Tea,45211.73,4.58,9867
+Espresso Based,Cappuccino (CAP),44274.2,5.96,7430
+Pre-Packaged Baked Goods,Sans Bakery,36851.54,5.85,6298
+Baked Goods,Sans Bakery,36263.77,5.96,6089
+Espresso Based,Hot Cocoa,35849.42,4.69,7640
+Espresso Based,Americano (USA),35230.73,4.61,7640
+Pre-Packaged Baked Goods,Gracie Baked,22917.4,4.6,4979
+Espresso Based,Mocha (MO),19001.1,6.91,2748
+Packaged,Lenka Bar,17155.51,3.71,4622
+Espresso Based,Macchiato,16562.14,4.57,3626
+Espresso Based,Flat White (FW),16405.98,6.16,2662
+Pre-Packaged Baked Goods,Lenka Bar,16116.67,3.71,4346
+Baked Goods,Colson Cookies,14443.74,4.7,3075
+Pre-Packaged Baked Goods,Nutella Banana Bread,12677.77,5.46,2321
+Espresso Based,Red Eye,12280.3,5.56,2208
+Espresso Based,Cortado (COR),12263.41,4.89,2510
+Water and Sparkling Juice,Boylan Soda,11024.74,3.13,3527
+Baked Goods,Nutella Banana Bread,10286.31,5.32,1935
+Espresso Based,Espresso (ESP),10086.49,4.16,2427
+Drip Based,Au Lait,5745.54,4.48,1283
+Pre-Packaged Baked Goods,Stroopwafel,5627.29,5.3,1062
+Espresso Based,Hot Cocoa(HC),5464.74,5.4,1012
+Packaged,Stroopwafel,5447.37,5.37,1014
+Retail,Retail Other,5284.87,20.4,259
+Packaged,Yogurt Jars,4919.08,4.18,1177
+Baked Goods,Oatmeal ( V / GF ),3607.94,5.59,645
+Food,Simply Mints,3249.78,3.06,1061
+Growler,Growler,3111.0,27.29,114
+Packaged,Simply Mints,3035.36,3.02,1006
+Packaged,Oatmeal ( V / GF ),2531.69,5.64,449
+Espresso Based,Macchiato(MAC),2474.41,5.09,486
+Baked Goods,Sexy Batch,2422.74,5.18,468
+Espresso Based,Red Eye(RED),2298.8,5.85,393
+Here,Latte H,2230.26,5.44,410
+Packaged,String Cheese,1853.61,1.97,941
+Baked Goods,Hungry Gnome Cookies,1720.55,5.7,302
+Tea Drinks,Tea Latte,1341.02,4.47,300
+Tea Growler,Toasted Pouch,1115.64,12.26,91
+Pre-Packaged Baked Goods,Yogurt Jars,1008.43,4.24,238
+Drip Based,96 oz Hot Coffee Box,957.6,50.4,19
+Espresso Based,Espresso Tonic (EST),856.75,4.84,177
+Retail,Clothes,824.0,24.24,34
+Here,Cappuccino H,759.3,5.1,149
+Retail,Retail Coffee Makers,685.7,12.03,57
+Espresso Based,Milk Steamer,669.65,3.19,210
+Espresso Based,Extra Shot,584.7,1.83,320
+Milk and Juice,Glass O' Milk,536.95,1.79,300
+Here,Americano H,526.74,3.87,136
+Here,Matcha H,510.19,5.73,89
+Tea Drinks,Tea Latte (TL),450.5,4.5,100
+Here,Latte H (L),439.74,5.94,74
+Here,Chai Latte H,352.69,5.19,68
+Baked Goods,String Cheese,310.36,2.1,148
+Here,Mocha H,310.25,5.75,54
+Here,Cortado H,284.49,4.25,67
+Here,Flat White H,236.75,5.04,47
+Packaged,Hungry Gnome Cookies,225.6,6.1,37
+Milk and Juice,Glass O' Milk (MILK),221.05,1.86,119
+Espresso Based,Espresso Tonic,220.0,4.68,47
+Baked Goods,Oatmeal,154.0,5.31,29
+Espresso Print,Cappuccino H (CAP),146.99,5.44,27
+Espresso Based,Extra Shot (+1),146.54,1.56,94
+Food,Lenka Bar,143.5,3.68,39
+Here,Espresso H,139.86,3.59,39
+Espresso Print,Chai Latte H,125.62,5.71,22
+Here,Macchiato H,119.81,4.28,28
+Espresso Print,Americano H (USA),89.94,3.75,24
+Espresso Print,Americano H,87.59,3.98,22
+Here,Mocha H (MO),81.44,7.4,11
+Espresso Print,Cappuccino H,76.75,4.8,16
+Here,Flat White H (FW),69.74,6.34,11
+Wholesale,Cartons,69.25,6.3,11
+Espresso Based,Milk Steamer(STEAM),68.0,3.4,20
+Wholesale,1/2 lb Ground,60.5,10.08,6
+Here,Hot Cocoa H,59.02,4.22,14
+Drip Based,Iced Misc,52.5,0.59,89
+Espresso Based,Flavor,46.95,0.73,64
+Food,Stroopwafel,45.0,5.0,9
+Drip Print,Au Lait H,42.89,4.77,9
+Espresso Based,Extra Pump $0.25,42.8,0.26,165
+Here,Red Eye H,39.09,5.58,7
+Here,Macchiato H(MAC),37.54,5.36,7
+Fridge,Yogurt Jars,36.0,4.5,8
+Milk and Juice,Chocolate Milk,36.0,4.5,8
+Baked Goods,Hungry Gnome Vegan Cookie,35.0,5.0,7
+Here,Espresso H (ESP),31.75,3.97,8
+Here,Cortado H (COR),22.77,5.69,4
+Here,Red Eye H(RED),22.0,4.4,5
+Here,Milk Steamer H,17.84,2.97,6
+Tea Growler,1/4 lb Tea,16.0,8.0,2
+Here,Extra Shot H,14.03,2.0,7
+Tea Print,Tea Latte H,9.75,4.88,2
+Fridge,Open Water,6.0,6.0,1
+Milk and Juice,Kombucha,5.5,5.5,1
+Drip Based,Cold Foam,5.0,1.0,5
+Baked Goods,Chocolate chip pancake muffin,5.0,5.0,1
+Here,Milk Steamer H(STEAM),3.5,1.75,2
+Espresso Based,Steam Milk,2.0,0.5,4
+Here,Flavor H,1.5,0.75,2
+Drip Based,Hot Water,0.5,0.5,1
+Drip Based,Pot Drip Waste,0.0,0.0,1681
+Drip Based,Cup Drip Waste,0.0,0.0,124
+Espresso Based,Waste Espresso,0.0,0.0,861
+Wholesale,3/4 lb Coffee (Employee),0.0,0.0,5

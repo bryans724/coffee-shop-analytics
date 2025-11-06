@@ -1,0 +1,9 @@
+cycler
+jupyter
+matplotlib
+numpy
+pandas
+python-dotenv
+scikit-learn
+sklearn
+warnings

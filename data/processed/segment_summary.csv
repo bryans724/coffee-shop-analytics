@@ -1,0 +1,10 @@
+Segment,Recency,Frequency,Monetary,Customer_Lifetime_Days,Avg_Transaction,Customer_Count,Percentage,Total_Revenue,Revenue_Percentage
+About to Sleep,508.72,1.0,4.98,0.0,4.98,13021,8.1,64788.01,3.3
+At Risk,620.26,1.96,9.75,14.89,5.03,9759,6.1,95155.7,4.9
+Champions,176.0,6.14,31.56,247.88,5.21,24804,15.4,782781.37,40.2
+Hibernating,829.32,1.0,4.9,0.0,4.9,28393,17.7,139201.77,7.2
+Loyal Customers,641.23,3.02,14.45,46.68,4.73,39485,24.6,570435.81,29.3
+New Customers,199.4,1.0,5.13,0.0,5.13,11508,7.2,59069.33,3.0
+Potential Loyalists,199.29,1.37,6.91,16.33,5.07,23026,14.3,159207.28,8.2
+Price Sensitive,728.67,1.09,4.66,1.46,4.39,5856,3.6,27287.85,1.4
+Promising,922.95,1.96,9.66,2.62,4.99,4871,3.0,47068.7,2.4
